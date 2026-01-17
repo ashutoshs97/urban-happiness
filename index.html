@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ranthambore Safari Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#C05B33", // Burnt Orange accent
+                        secondary: "#2F3E30", // Deep Forest Green
+                        "background-light": "#FFFAF0", // Warm Cream
+                        "background-dark": "#1A1816", // Dark Warm Charcoal
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#262320",
+                        "footer-dark": "#1F2937", // Dark Charcoal for footer
+                        "gold": "#D4AF37",
+                        "charcoal": "#333333", // New charcoal for headers
+                        "charcoal-dark": "#222222",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Lato", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .dark .glass-panel {
+            background: rgba(30, 30, 30, 0.7);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C05B33;
+            border-radius: 4px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200 font-sans antialiased selection:bg-primary selection:text-white transition-colors duration-300">
+<nav class="sticky top-0 z-50 bg-secondary dark:bg-black text-white shadow-xl">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-4xl text-primary">landscape</span>
+<div>
+<h1 class="font-display font-bold text-xl leading-none tracking-wide text-white">Ranthambore</h1>
+<p class="text-[10px] text-gray-300 uppercase tracking-[0.2em]">National Park</p>
+</div>
+</div>
+<div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide items-center">
+<a class="hover:text-primary transition-colors text-gray-200" href="#">HOME</a>
+<a class="text-primary border-b-2 border-primary pb-1" href="#">SAFARI BOOKING</a>
+<a class="hover:text-primary transition-colors text-gray-200" href="#">PACKAGES</a>
+<a class="bg-primary hover:bg-orange-700 text-white px-5 py-2 rounded-full transition-colors" href="#">CONTACT US</a>
+</div>
+<div class="md:hidden">
+<button class="text-white hover:text-primary"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div>
+</div>
+</nav>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<div class="lg:col-span-8 space-y-12">
+<div class="text-center lg:text-left border-b border-gray-200 dark:border-gray-700 pb-6">
+<h2 class="font-display text-4xl lg:text-5xl font-bold text-secondary dark:text-gray-100 mb-4">
+<span class="text-primary">Safari</span> Booking Options
+                    </h2>
+<p class="text-lg text-gray-600 dark:text-gray-400 font-light">Explore the wilderness of Ranthambore with our tailored safari experiences.</p>
+</div>
+<section>
+<div class="flex items-center mb-6">
+<span class="material-symbols-outlined text-primary mr-2 text-2xl">payments</span>
+<h3 class="font-display text-2xl font-bold text-secondary dark:text-gray-200">Current Safari Pricing (2026)</h3>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] border border-gray-100 dark:border-gray-700 overflow-hidden group hover:shadow-xl transition-all duration-300">
+<div class="bg-secondary p-4 flex justify-between items-center relative overflow-hidden">
+<div class="absolute inset-0 bg-black/10"></div>
+<h4 class="text-xl font-bold text-white font-display z-10 relative">Gypsy Safari</h4>
+<span class="material-symbols-outlined text-white z-10 relative">directions_car</span>
+</div>
+<div class="p-6 space-y-6">
+<div class="flex justify-between items-end border-b border-gray-100 dark:border-gray-700 pb-4">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 uppercase font-bold tracking-wider mb-1">Indian Citizens</p>
+<p class="text-2xl font-bold text-secondary dark:text-white font-display">INR 2050</p>
+</div>
+<span class="text-xs font-normal text-gray-400 mb-2">/ Seat</span>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 uppercase font-bold tracking-wider mb-1">Foreign Tourists</p>
+<p class="text-2xl font-bold text-secondary dark:text-white font-display">INR 3500</p>
+</div>
+<span class="text-xs font-normal text-gray-400 mb-2">/ Seat</span>
+</div>
+<div class="bg-gray-50 dark:bg-gray-800/50 p-3 rounded-lg flex items-start gap-2 text-xs text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-sm text-primary">info</span>
+<p>Max 6 persons per Gypsy. Children under 5 are free.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] border border-gray-100 dark:border-gray-700 overflow-hidden group hover:shadow-xl transition-all duration-300">
+<div class="bg-charcoal-dark p-4 flex justify-between items-center relative overflow-hidden">
+<div class="absolute inset-0 bg-primary/20"></div>
+<h4 class="text-xl font-bold text-white font-display z-10 relative">Canter Safari</h4>
+<span class="material-symbols-outlined text-white z-10 relative">airport_shuttle</span>
+</div>
+<div class="p-6 space-y-6">
+<div class="flex justify-between items-end border-b border-gray-100 dark:border-gray-700 pb-4">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 uppercase font-bold tracking-wider mb-1">Indian Citizens</p>
+<p class="text-2xl font-bold text-secondary dark:text-white font-display">INR 1600</p>
+</div>
+<span class="text-xs font-normal text-gray-400 mb-2">/ Person</span>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 uppercase font-bold tracking-wider mb-1">Foreign Tourists</p>
+<p class="text-2xl font-bold text-secondary dark:text-white font-display">INR 2800</p>
+</div>
+<span class="text-xs font-normal text-gray-400 mb-2">/ Person</span>
+</div>
+<div class="bg-gray-50 dark:bg-gray-800/50 p-3 rounded-lg flex items-start gap-2 text-xs text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-sm text-primary">info</span>
+<p>Open-roof bus for larger groups (20 seats). Economical option.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 bg-amber-50 dark:bg-amber-900/10 border-l-4 border-amber-500 p-5 rounded-r-lg shadow-sm">
+<div class="flex">
+<div class="flex-shrink-0">
+<span class="material-symbols-outlined text-amber-600">warning</span>
+</div>
+<div class="ml-3">
+<h3 class="text-sm font-bold text-amber-800 dark:text-amber-200 font-display">Important Booking Notes</h3>
+<div class="mt-2 text-sm text-amber-700 dark:text-amber-300">
+<ul class="list-disc pl-5 space-y-1">
+<li>Rates are subject to revision by the Rajasthan Forest Department without prior notice.</li>
+<li>Charges depend on vehicle type and nationality.</li>
+<li>Zones 1-5 closed on Tuesdays; Zones 6-10 closed on Wednesdays.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center mb-6">
+<span class="material-symbols-outlined text-primary mr-2 text-2xl">schedule</span>
+<h3 class="font-display text-2xl font-bold text-secondary dark:text-gray-200">Safari Timing Schedule 2026</h3>
+</div>
+<div class="overflow-hidden rounded-xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] border border-gray-100 dark:border-gray-700 bg-white dark:bg-surface-dark">
+<table class="min-w-full divide-y divide-gray-100 dark:divide-gray-700">
+<thead class="bg-secondary text-white">
+<tr>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider" scope="col">Months</th>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider" scope="col">Morning</th>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider" scope="col">Afternoon</th>
+</tr>
+</thead>
+<tbody class="bg-white dark:bg-surface-dark divide-y divide-gray-100 dark:divide-gray-800">
+<tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-secondary dark:text-gray-100 font-display">Oct 1 - Oct 31</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">6:30 AM - 10:00 AM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">2:30 PM - 6:00 PM</td>
+</tr>
+<tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors bg-gray-50/50 dark:bg-gray-800/20">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-secondary dark:text-gray-100 font-display">Nov 1 - Jan 31</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">7:00 AM - 10:30 AM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">2:00 PM - 5:30 PM</td>
+</tr>
+<tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-secondary dark:text-gray-100 font-display">Feb 1 - Mar 31</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">6:30 AM - 10:00 AM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">2:30 PM - 6:00 PM</td>
+</tr>
+<tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors bg-gray-50/50 dark:bg-gray-800/20">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-secondary dark:text-gray-100 font-display">Apr 1 - May 15</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">6:00 AM - 9:30 AM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 dark:text-gray-400">3:00 PM - 6:30 PM</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="space-y-8">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-primary mr-2 text-2xl">commute</span>
+<h3 class="font-display text-2xl font-bold text-secondary dark:text-gray-200">Types of Safari</h3>
+</div>
+<div class="flex flex-col md:flex-row gap-6 items-start bg-white dark:bg-surface-dark p-6 rounded-xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] border border-gray-100 dark:border-gray-800">
+<div class="w-full md:w-1/3 flex-shrink-0">
+<img alt="Open Gypsy Jeep Safari" class="w-full h-48 object-cover rounded-lg shadow-md transform transition duration-500 hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAteHImiLr5pOr2-PAhnSMzqhVvlo32Jd_kx0HCPd08J-5FiLFx1DI42Mj_PvRExgusRQFyOW_Lg75yBdkVXvo9YNiDubhMDT7eWmNyHca66p_jOyloMWiMMdKs5a1LXNPH0BPCLbE2oaX_j2EJFsQVhEFCEFk6Hy3TloPkdINSlIY0eksNhVKUnhcko8wgYkjCzDd_E1N19KLi3xA2G9ATixGa23gGglSPgh9Q6P98jFQTk8dgx0eJZ1cx0O_1c-8Atr5y-bo54PyQ"/>
+<span class="block text-center text-xs font-bold text-primary uppercase mt-3 tracking-widest border border-primary/20 rounded-full py-1 bg-primary/5">Gypsy Safari</span>
+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold text-secondary dark:text-gray-100 mb-2 font-display">Maruti Gypsy (6 Seater)</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                The Gypsy is a 4-wheel drive vehicle open from all sides, offering the best viewing angles for photography and bird watching. It can traverse narrow trails and rugged terrain where larger vehicles cannot go. Ideal for small groups and families seeking a private experience.
+                            </p>
+<ul class="text-sm space-y-2 text-gray-600 dark:text-gray-400">
+<li class="flex items-center"><span class="material-symbols-outlined text-green-600 text-sm mr-2">check_circle</span> Perfect for photography</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-green-600 text-sm mr-2">check_circle</span> Can access all zones</li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-6 items-start bg-white dark:bg-surface-dark p-6 rounded-xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] border border-gray-100 dark:border-gray-800">
+<div class="w-full md:w-1/3 flex-shrink-0">
+<img alt="Safari Canter Bus" class="w-full h-48 object-cover rounded-lg shadow-md transform transition duration-500 hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASs23lle3xB74OHuczZU97hCHvzfK5nqUYcYIL4Eg-_0qOrjLKQzX_CHUx1eyE3ZzN8Iim4SX51zc2ve9GDMF8ZcOseU5alYa53cZ6xSPLd3zIGkLnxfg3nbVIukQeUQoWYxt3QrS5C-jDiM-78L9qiv_ssc9RhoO8Af3sZtgRTagdJ6iP5f8dSrA_nwl2qMfi02fU5afHi1UGUWkMPbsdzkEtfo7Baqmz8wiCtVw_6GLrYXJUWtj7YMddNxRXqbUxzS-8JILowAKz"/>
+<span class="block text-center text-xs font-bold text-primary uppercase mt-3 tracking-widest border border-primary/20 rounded-full py-1 bg-primary/5">Canter Safari</span>
+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold text-secondary dark:text-gray-100 mb-2 font-display">Canter Bus (20 Seater)</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                The Canter is an open-top bus designed for larger groups. It offers an elevated vantage point which can be advantageous for spotting tigers in tall grass. It's a cost-effective way to explore the park and is available in specific zones.
+                            </p>
+<ul class="text-sm space-y-2 text-gray-600 dark:text-gray-400">
+<li class="flex items-center"><span class="material-symbols-outlined text-green-600 text-sm mr-2">check_circle</span> Economical for large groups</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-green-600 text-sm mr-2">check_circle</span> Higher seating position</li>
+</ul>
+</div>
+</div>
+</section>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<div class="flex items-center mb-2">
+<span class="material-symbols-outlined text-primary mr-2 text-xl">gavel</span>
+<h3 class="font-display text-xl font-bold text-secondary dark:text-gray-200">Safari Rules</h3>
+</div>
+<div class="bg-white dark:bg-surface-dark rounded-xl p-5 border border-gray-100 dark:border-gray-700 shadow-sm">
+<ul class="space-y-4">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-0.5 mr-3 text-lg">verified_user</span>
+<span class="text-sm text-gray-600 dark:text-gray-400">Carry original ID proof used for booking.</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-0.5 mr-3 text-lg">volume_off</span>
+<span class="text-sm text-gray-600 dark:text-gray-400">Keep silence. Shouting or blowing horns is strictly prohibited.</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-0.5 mr-3 text-lg">no_flash</span>
+<span class="text-sm text-gray-600 dark:text-gray-400">Do not use flash while photographing wildlife.</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-0.5 mr-3 text-lg">do_not_step</span>
+<span class="text-sm text-gray-600 dark:text-gray-400">Don't step down from the vehicle during the ride.</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center mb-2">
+<span class="material-symbols-outlined text-primary mr-2 text-xl">help_outline</span>
+<h3 class="font-display text-xl font-bold text-secondary dark:text-gray-200">Common FAQs</h3>
+</div>
+<div class="space-y-3">
+<details class="group bg-white dark:bg-surface-dark rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-sm text-gray-800 dark:text-gray-200">
+<span>How far in advance should I book?</span>
+<span class="transition group-open:rotate-180 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="text-gray-600 dark:text-gray-400 mt-0 px-4 pb-4 text-sm leading-relaxed border-t border-gray-100 dark:border-gray-700 pt-3">
+                                    Booking opens 90 days in advance. Gypsy safaris sell out very quickly, so we recommend booking as soon as the window opens.
+                                </p>
+</details>
+<details class="group bg-white dark:bg-surface-dark rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-sm text-gray-800 dark:text-gray-200">
+<span>Can I choose my safari zone?</span>
+<span class="transition group-open:rotate-180 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="text-gray-600 dark:text-gray-400 mt-0 px-4 pb-4 text-sm leading-relaxed border-t border-gray-100 dark:border-gray-700 pt-3">
+                                    Yes, you can select a preferred zone subject to availability. Zones 1-5 are considered premium for tiger sightings.
+                                </p>
+</details>
+<details class="group bg-white dark:bg-surface-dark rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4 text-sm text-gray-800 dark:text-gray-200">
+<span>Are cameras allowed?</span>
+<span class="transition group-open:rotate-180 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="text-gray-600 dark:text-gray-400 mt-0 px-4 pb-4 text-sm leading-relaxed border-t border-gray-100 dark:border-gray-700 pt-3">
+                                    Yes, hand-held cameras are allowed. Professional video equipment might require special permits and fees.
+                                </p>
+</details>
+</div>
+</div>
+</div>
+</div>
+<aside class="lg:col-span-4 relative">
+<div class="sticky top-28 space-y-6">
+<div class="bg-white dark:bg-surface-dark rounded-2xl shadow-xl overflow-hidden border border-gray-100 dark:border-gray-700">
+<div class="bg-charcoal-dark p-6 text-center">
+<h3 class="font-display text-xl font-bold text-white tracking-wide">Book Your Adventure</h3>
+<p class="text-gray-400 text-xs mt-1 uppercase tracking-wider">Select dates to check availability</p>
+</div>
+<div class="p-4 bg-gray-50 dark:bg-surface-dark/50 border-b border-gray-200 dark:border-gray-700">
+<div class="flex justify-between items-center mb-4">
+<button class="p-1 hover:bg-white dark:hover:bg-gray-700 rounded-full transition shadow-sm"><span class="material-symbols-outlined text-gray-600 dark:text-gray-300 text-sm">chevron_left</span></button>
+<span class="font-bold text-gray-800 dark:text-gray-100 font-display text-lg">January 2026</span>
+<button class="p-1 hover:bg-white dark:hover:bg-gray-700 rounded-full transition shadow-sm"><span class="material-symbols-outlined text-gray-600 dark:text-gray-300 text-sm">chevron_right</span></button>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center mb-2">
+<span class="text-[10px] font-bold text-gray-400">SU</span>
+<span class="text-[10px] font-bold text-gray-400">MO</span>
+<span class="text-[10px] font-bold text-gray-400">TU</span>
+<span class="text-[10px] font-bold text-gray-400">WE</span>
+<span class="text-[10px] font-bold text-gray-400">TH</span>
+<span class="text-[10px] font-bold text-gray-400">FR</span>
+<span class="text-[10px] font-bold text-gray-400">SA</span>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-sm">
+<span class="p-2 text-gray-300 dark:text-gray-600">28</span>
+<span class="p-2 text-gray-300 dark:text-gray-600">29</span>
+<span class="p-2 text-gray-300 dark:text-gray-600">30</span>
+<span class="p-2 text-gray-300 dark:text-gray-600">31</span>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">1</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">2</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">3</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">4</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">5</button>
+<button class="p-2 bg-primary text-white rounded-lg shadow-lg transform scale-105 font-bold">6</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">7</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">8</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">9</button>
+<button class="p-2 hover:bg-primary/10 hover:text-primary rounded-lg text-gray-700 dark:text-gray-300 transition-colors">10</button>
+</div>
+</div>
+<div class="p-6 space-y-5">
+<div class="space-y-5">
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Safari Mode</label>
+<div class="relative">
+<select class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm focus:ring-primary focus:border-primary py-2.5 shadow-sm">
+<option>Choose Safari Mode</option>
+<option>Gypsy</option>
+<option>Canter</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Zone</label>
+<select class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm focus:ring-primary focus:border-primary py-2.5 shadow-sm">
+<option>Any Zone</option>
+<option>Zone 1</option>
+<option>Zone 2</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Shift</label>
+<select class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm focus:ring-primary focus:border-primary py-2.5 shadow-sm">
+<option>Morning</option>
+<option>Evening</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Contact Details</label>
+<input class="w-full mb-3 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm focus:ring-primary focus:border-primary py-2.5 shadow-sm" placeholder="Full Name" type="text"/>
+<div class="flex gap-2 mb-3">
+<div class="w-24 relative">
+<select class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm focus:ring-primary focus:border-primary pl-2 pr-6 py-2.5 shadow-sm">
+<option>+91</option>
+<option>+1</option>
+</select>
+</div>
+<input class="flex-1 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm focus:ring-primary focus:border-primary py-2.5 shadow-sm" placeholder="Mobile Number" type="tel"/>
+</div>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm focus:ring-primary focus:border-primary py-2.5 shadow-sm" placeholder="Email Address" type="email"/>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-orange-700 text-white font-bold py-3.5 px-4 rounded-lg shadow-lg transform transition hover:-translate-y-0.5 focus:ring-2 focus:ring-offset-2 focus:ring-primary mt-4 flex justify-center items-center uppercase tracking-wider text-sm">
+<span class="material-symbols-outlined mr-2">search</span> Check Availability
+                            </button>
+</div>
+<div class="bg-gray-50 dark:bg-gray-800 px-6 py-3 text-center border-t border-gray-200 dark:border-gray-700">
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-green-600 text-sm">lock</span>
+<p class="text-[10px] text-gray-500 dark:text-gray-400 uppercase tracking-wide">Secure booking powered by Ranthambore Official</p>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex items-center space-x-4 shadow-md">
+<div class="bg-primary/10 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<div>
+<h4 class="font-bold text-secondary dark:text-gray-100 text-sm font-display">Need Help Booking?</h4>
+<p class="text-xs text-gray-600 dark:text-gray-400 mt-1">Our experts are available 24/7</p>
+<a class="text-sm font-bold text-primary hover:underline block mt-0.5" href="#">+91 7834942435</a>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<footer class="bg-footer-dark text-gray-300 mt-20 border-t border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center space-x-2 mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">landscape</span>
+<h2 class="font-display font-bold text-2xl text-white tracking-wide">Jungle Safari India</h2>
+</div>
+<p class="text-sm leading-relaxed text-gray-400 max-w-sm mb-8 font-light">
+                        Experience the untamed beauty of Ranthambore with our premium safari packages. We are a registered private travel agency organizing Hotel, Safari and Tour Packages.
+                    </p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-gray-800 border border-gray-700 flex items-center justify-center hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 text-gray-400" href="#">
+<span class="text-sm font-bold">FB</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-800 border border-gray-700 flex items-center justify-center hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 text-gray-400" href="#">
+<span class="text-sm font-bold">IG</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-800 border border-gray-700 flex items-center justify-center hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 text-gray-400" href="#">
+<span class="text-sm font-bold">TW</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-800 border border-gray-700 flex items-center justify-center hover:bg-primary hover:border-primary hover:text-white transition-all duration-300 text-gray-400" href="#">
+<span class="text-sm font-bold">YT</span>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-white font-bold uppercase tracking-widest mb-6 text-xs border-b border-gray-700 pb-2 inline-block">Explore</h3>
+<ul class="space-y-3 text-sm font-light">
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>Home</a></li>
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>Safari Booking</a></li>
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>Chambal Safari</a></li>
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>Hotel Booking</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold uppercase tracking-widest mb-6 text-xs border-b border-gray-700 pb-2 inline-block">Information</h3>
+<ul class="space-y-3 text-sm font-light">
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>Cancellation Policy</a></li>
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>Terms &amp; Condition</a></li>
+<li><a class="hover:text-primary transition-colors flex items-center group" href="#"><span class="w-0 group-hover:w-2 h-px bg-primary mr-0 group-hover:mr-2 transition-all duration-300"></span>How To Reach</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-black py-6 border-t border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+<p>© 2026 RanthamboreTigerReserve.in | All rights reserved.</p>
+<p class="mt-2 md:mt-0">Private safari booking facility. Not an official government website.</p>
+</div>
+</div>
+</footer>
+
+</body></html>
